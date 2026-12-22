@@ -1,0 +1,16 @@
+{
+  "name": "sucproject-merkle-batch-verification",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 0.0.0.0",
+    "build": "tsc -b && vite build",
+    "test": "vitest run",
+    "chain": "hardhat --config hardhat.config.cjs node",
+    "deploy:local": "hardhat --config hardhat.config.cjs run scripts/deploy.cjs --network localhost",
+    "contract:test": "hardhat --config hardhat.config.cjs test"
+  },
+  "dependencies": { "@vitejs/plugin-react": "^4.3.4", "ethers": "^6.13.0", "react": "^18.3.1", "react-dom": "^18.3.1", "react-router-dom": "^6.28.0" },
+  "devDependencies": { "@nomicfoundation/hardhat-ethers": "^3.0.8", "@types/react": "^18.3.12", "@types/react-dom": "^18.3.1", "typescript": "^5.7.2", "vite": "^6.0.1", "vitest": "^2.1.8", "hardhat": "^2.22.17" }
+}
